@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+
+	<head>
+		<title>Cart Quantity</title>
+
+
+		<style>
+            .show-quantity {
+                background-color: yellow;
+                border-radius: 50%;
+            }
+		</style>
+	</head>
+
+	<body>
+        <button class="show-quantity" onclick="
+            console.log(`Cart Quantity: ${cartQuantity}`);
+            ">Show Quantity</button>
+        <button class="add-cart" onclick="
+            cartQuantity++;
+            console.log(`Cart Quantity: ${cartQuantity}`);
+            ">Add to Cart</button>
+        <button class="quan-2" onclick="
+            cartQuantity +=2;
+            console.log(`Cart Quantity ${cartQuantity}`);
+            ">+2</button>
+        <button class="quan-3" onclick="
+            cartQuantity +=3;
+            console.log(`Cart Quantity ${cartQuantity}`)
+            ">+3</button>
+        <button class="rest-cart" onclick="
+            cartQuantity =0;
+            console.log('Cart was reset.');
+            console.log(`Cart Quantity ${cartQuantity}`);
+            ">Reset Cart</button>
+		<script>
+            let cartQuantity = 0; //camelCase is the standard for JavaScript
+
+
+		</script>
+	</body>
+
+</html>

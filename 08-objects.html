@@ -1,0 +1,177 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Objects</title>
+
+    <style></style>
+  </head>
+
+  <body>
+    <script>
+      // Object = An object groupsa multiple values together as a single value. It is a collection of properties and methods.
+      // Inside object, we can use any type of value
+
+      /*
+
+
+      const product1 = {
+        name: "shocks",
+        price: 1090,
+      };
+      console.log(product1);
+      console.log(product1.name);
+      console.log(product1.price);
+      console.log(typeof product1);
+      console.log(typeof product1.name, typeof product1.price);
+
+      product1.name = "shoes";
+      console.log(product1);
+
+      product1.newProperty = false;
+      console.log(product1);
+
+      delete product1.newProperty;
+      console.log(product1);
+
+      // Object - Use due to it's make our code more organized
+
+      // - let us group and use multiple values together
+
+
+      const product2 = {
+        name: 'shirt',
+        'stock-number': 75,
+        rating: {
+          stars: 4.5,
+          count: 196,
+        },                     // Funtion is another type of value is JS.
+
+        fun: function function1() {
+          console.log('Function inside the object.');
+        }
+      };
+      console.log(product2);
+      console.log(product2.name);
+      console.log(product2['name']);
+
+      // console.log(product2.deliver-time) //----  This gives error dur to - this sign which recognised as negative sign
+      // // so we use
+      console.log(product2['delivery-time']);  // undefined as upto here no deliver-time property
+
+      product2['delivery-time'] = '7 Day';
+      console.log(product2);
+
+      console.log(product2.rating.count);
+
+      product2.fun();
+
+      console.log(`console is ${typeof console}`);
+      console.log(`console.log is ${typeof console.log}`);
+
+
+      /*
+
+
+        Function inside object = Method
+
+        Math.random()  ----  here math is "object" and random() is "function" and together used called "method"
+
+        Built-in Objects = They are provided by the language
+        like - math and console
+        2 more - JSON and localStorage
+
+        JSON(JavaScript Object Notation)
+        - a syntax
+        - similar to JS object
+        - but has less features (like don't suppon fuction inside the object and also '' - single quote doesn't support)
+        - JSON is more universal (understand by other languages also)
+
+        We use JSON
+        - when we send data between computers
+        -whenn we store data
+
+        Buit-in JSON Object
+        Converts JS Object to JSON
+
+        localStorage
+        - only supports string
+
+
+      */
+
+      /*
+
+
+      console.log(JSON.stringify(product2)); // here function inside object ignored as JSON doesn't support
+
+      const jsonString = JSON.stringify(product2)
+
+      console.log(JSON.parse(jsonString))
+
+
+      */
+
+
+      console.log('hello'.length);
+
+      console.log('hello'.toUpperCase());
+      console.log(true.toString());
+      console.log(3.0.toString());
+
+      // Autoboxing - special object
+      // it does not work with - null and undefined object
+
+      console.log(typeof true.toString())
+
+      const object1 = {
+        message: 'hello'
+      };
+      const object2 = object1;      // Copy by Reference
+
+      object1.message = 'Good job!';
+      console.log(object1);
+      console.log(object2);
+
+      const object3 = {
+        message: 'Good job!'
+      };
+
+      console.log(object3 === object1);     // Objects are reference only
+      console.log(object1 === object2);     // They can't compare inside the object
+
+
+      // Shortcuts for Objects
+
+      const object4 = {
+        message: 'Good job!',
+        price: 799
+      };
+      //const message = object4.message;
+      const {message, price} = object4;           // This is shortcut for the above
+      console.log(message);
+      console.log(price);
+
+      // destructurng ---- easire way to take properties out of an object
+
+      // Shorthand property and shorthand method
+
+      const object5 = {
+        // message: message
+        message,
+        // method: function function1() {
+        //   console.log('method');
+        // },
+        method() {         // this is shorthand method
+          console.log('method');
+        }
+      };
+      console.log(object5);
+      object5.method();
+
+
+
+
+
+    </script>
+  </body>
+</html>

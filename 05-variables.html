@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Variable</title>
+
+
+</head>
+
+<body>
+
+
+    <script>
+        let var1 = 3;
+        console.log(var1);
+        console.log(var1+5);
+
+        let calc = 25+6;
+        console.log(calc+11);
+
+        let res = calc+var1+100;
+        console.log(res);
+
+        let msg = "Scamming soon..."
+        console.log(msg); console.log(":");
+
+        var1 = 9;
+        console.log(var1);
+
+        var1 += 5;
+        console.log(var1);
+
+        // ---- ; ---- meaning end of instruction
+        // in variables name, not start with number and not use of any symbol
+        // some symbol like $ and _ may be used and
+
+        // Keep it const if you don't want to change it
+        const var2 = 7;
+        // numeric literals leading with 0 can cause the Syntax error
+        // new modern JavaScript - strict mode/ES6 modules doesn't allow
+        // older JS, numbers like 07 were interpreted as - Octal (base 8)
+        console.log(var2);
+
+        var var3 = 36; // this was like - let, but in new JS it was avoided.
+        console.log(var3);
+
+        console.log(typeof msg)
+        console.log(typeof var3,var2,msg,var1)
+        console.log(typeof var1, typeof msg, typeof var2, typeof var3)
+
+    </script>
+
+</body>
+
+</html>

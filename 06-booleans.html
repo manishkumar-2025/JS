@@ -1,0 +1,119 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Booleans</title>
+
+    <style></style>
+  </head>
+
+  <body>
+    <script>
+      console.log(78 < 9);
+      console.log(typeof (78 < 9));
+
+      // = = = is for equal to
+      // ! = = is for not equal to
+
+      console.log(8 == "8.00"); // before comparing the operands are converted into same type
+      console.log(8 === "8.00"); // compare both value and data type
+
+      console.log(true == 1); // true
+      console.log(true === 1); // false
+
+      console.log(null == undefined); // true
+      console.log(null === undefined); // false
+
+      // Order of operations are same as that of - PYTHON
+
+      if (false) {
+        console.log("You gonna to DIE");
+      } else {
+        console.log("Still you gonna to DIE in few minutes");
+      }
+
+      const age = 17;
+      if (age >= 18) {
+        console.log("You drive towards HELL!");
+      } else if (age >= 16) {
+        console.log("Almost reach to the HELL!");
+      } else {
+        console.log("Someone drive for you, which direct you to HELL!");
+      }
+
+      console.log(true && false); // AND gate
+      console.log(true || false); // OR gate
+      console.log(!true); // NOT gate
+
+      /*
+        Falshy values -
+        false, 0, '', NaN, undefined, null, NaN
+        Any value not on this list is truthy
+      */
+      if (0) {
+        console.log("truthy");
+      }
+
+      // in if () cartQuantity>0 -- true or false
+      // only cartQuantity -- truthy or falsy
+      cartQuantity = 5;
+      if (cartQuantity > 0) {
+        console.log("Cart has product1s.");
+      }
+      if (cartQuantity) {
+        console.log("Cart has product1s.");
+      }
+
+      console.log(!0); //true
+      console.log("text" / 5); //NaN
+      let var4;
+      console.log(var4); //undefined
+      const var5 = undefined;
+      console.log(var5);
+
+      /*
+        Shortcuts for If-Statements
+        - Ternary Operator ? :
+        - Guard Operator &&
+        - Default Operator ||
+      */
+
+      // Ternary Operator
+      /*
+        condition ? valueIfTrue : valueIfFalse
+      */
+      const res1 = true ? "truthy" : "falsy";
+      const res2 = 0 ? "truthy" : "falsy";
+
+      console.log(res1); // truthy
+      console.log(res2); // falsy
+
+      // Guard Operator (&&)
+      // If the left side is truthy, the right side executes.
+      false && console.log("react"); // Nothing happens
+
+      const msg1 = 7 && "hello";
+      console.log(msg1); // hello
+
+      // Equivalent if statement
+      let msg2;
+      if (7) {
+        msg2 = "hello";
+      }
+      console.log(msg2); // hello
+
+      // Default Operator (||)
+      // Returns the first truthy value.
+      const currency = undefined || "USD";
+      console.log(currency); // USD
+
+      // Equivalent if statement
+      let currency2;
+
+      if (!currency2) {
+        currency2 = "USD";
+      }
+
+      console.log(currency2); // USD
+    </script>
+  </body>
+</html>

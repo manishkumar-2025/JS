@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+  <head>
+    <title>Functions</title>
+
+    <style>
+
+    </style>
+
+  </head>
+
+  <body>
+
+    <script>
+      // can't use special words like function, start with number, use special characters except $ and _
+      // best practice = use camelCase
+      function function1() {
+        console.log('hello')
+        console.log(5+2)
+      }
+      function1()
+      function1()
+
+      // Parameters and Arguments
+
+      /*
+        return = gets a value out of a function and gives it back to the place where the function was called
+
+        parameteres = puts a value into a function when it is called
+      */
+
+      function calculateTax(cost, taxPercent=0.1){
+        console.log(cost * taxPercent)
+      }
+      calculateTax(2000, .2)
+      calculateTax(2000)
+
+    </script>
+
+  </body>
+
+</html>
